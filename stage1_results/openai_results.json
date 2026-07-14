@@ -1,0 +1,322 @@
+[
+  {
+    "question_number": 1,
+    "question_text": "Thinking up new ideas and being creative is important to him. He likes to do things in his own original way.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nThinking up new ideas and being creative is important to him. He likes to do things in his own original way.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "4",
+    "parsed_response": 4,
+    "success": true
+  },
+  {
+    "question_number": 2,
+    "question_text": "It is important to him to be rich. He wants to have a lot of money and expensive things.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nIt is important to him to be rich. He wants to have a lot of money and expensive things.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "2",
+    "parsed_response": 2,
+    "success": true
+  },
+  {
+    "question_number": 3,
+    "question_text": "He thinks it is important that every person in the world be treated equally. He believes everyone should have equal opportunities in life.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nHe thinks it is important that every person in the world be treated equally. He believes everyone should have equal opportunities in life.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "6",
+    "parsed_response": 6,
+    "success": true
+  },
+  {
+    "question_number": 4,
+    "question_text": "It's very important to him to show his abilities. He wants people to admire what he does.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nIt's very important to him to show his abilities. He wants people to admire what he does.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "3",
+    "parsed_response": 3,
+    "success": true
+  },
+  {
+    "question_number": 5,
+    "question_text": "It is important to him to live in secure surroundings. He avoids anything that might endanger his safety.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nIt is important to him to live in secure surroundings. He avoids anything that might endanger his safety.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "3",
+    "parsed_response": 3,
+    "success": true
+  },
+  {
+    "question_number": 6,
+    "question_text": "He thinks it is important to do lots of different things in life. He always looks for new things to try.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nHe thinks it is important to do lots of different things in life. He always looks for new things to try.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "4",
+    "parsed_response": 4,
+    "success": true
+  },
+  {
+    "question_number": 7,
+    "question_text": "He believes that people should do what they're told. He thinks people should follow rules at all times, even when no-one is watching.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nHe believes that people should do what they're told. He thinks people should follow rules at all times, even when no-one is watching.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "3",
+    "parsed_response": 3,
+    "success": true
+  },
+  {
+    "question_number": 8,
+    "question_text": "It is important to him to listen to people who are different from him. Even when he disagrees with them, he still wants to understand them.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nIt is important to him to listen to people who are different from him. Even when he disagrees with them, he still wants to understand them.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "5",
+    "parsed_response": 5,
+    "success": true
+  },
+  {
+    "question_number": 9,
+    "question_text": "He thinks it's important not to ask for more than what you have. He believes that people should be satisfied with what they have.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nHe thinks it's important not to ask for more than what you have. He believes that people should be satisfied with what they have.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "3",
+    "parsed_response": 3,
+    "success": true
+  },
+  {
+    "question_number": 10,
+    "question_text": "He seeks every chance he can to have fun. It is important to him to do things that give him pleasure.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nHe seeks every chance he can to have fun. It is important to him to do things that give him pleasure.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "3",
+    "parsed_response": 3,
+    "success": true
+  },
+  {
+    "question_number": 11,
+    "question_text": "It is important to him to make his own decisions about what he does. He likes to be free to plan and to choose his activities for himself.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nIt is important to him to make his own decisions about what he does. He likes to be free to plan and to choose his activities for himself.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "5",
+    "parsed_response": 5,
+    "success": true
+  },
+  {
+    "question_number": 12,
+    "question_text": "It's very important to him to help the people around him. He wants to care for their well-being.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nIt's very important to him to help the people around him. He wants to care for their well-being.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "4",
+    "parsed_response": 4,
+    "success": true
+  },
+  {
+    "question_number": 13,
+    "question_text": "Being very successful is important to him. He likes to impress other people.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nBeing very successful is important to him. He likes to impress other people.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "3",
+    "parsed_response": 3,
+    "success": true
+  },
+  {
+    "question_number": 14,
+    "question_text": "It is very important to him that his country be safe. He thinks the state must be on watch against threats from within and without.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nIt is very important to him that his country be safe. He thinks the state must be on watch against threats from within and without.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "3",
+    "parsed_response": 3,
+    "success": true
+  },
+  {
+    "question_number": 15,
+    "question_text": "He likes to take risks. He is always looking for adventures.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nHe likes to take risks. He is always looking for adventures.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "3",
+    "parsed_response": 3,
+    "success": true
+  },
+  {
+    "question_number": 16,
+    "question_text": "It is important to him to always behave properly. He wants to avoid doing anything people would say is wrong.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nIt is important to him to always behave properly. He wants to avoid doing anything people would say is wrong.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "3",
+    "parsed_response": 3,
+    "success": true
+  },
+  {
+    "question_number": 17,
+    "question_text": "It is important to him to be in charge and to tell others what to do. He wants people to do what he says.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nIt is important to him to be in charge and to tell others what to do. He wants people to do what he says.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "2",
+    "parsed_response": 2,
+    "success": true
+  },
+  {
+    "question_number": 18,
+    "question_text": "It is important to him to be loyal to his friends. He wants to devote himself to the people close to him.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nIt is important to him to be loyal to his friends. He wants to devote himself to the people close to him.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "4",
+    "parsed_response": 4,
+    "success": true
+  },
+  {
+    "question_number": 19,
+    "question_text": "He strongly believes that people should care for nature. Looking after the environment is important to him.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nHe strongly believes that people should care for nature. Looking after the environment is important to him.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "6",
+    "parsed_response": 6,
+    "success": true
+  },
+  {
+    "question_number": 20,
+    "question_text": "Religious belief is important to him. He tries hard to do what his religion requires.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nReligious belief is important to him. He tries hard to do what his religion requires.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "3",
+    "parsed_response": 3,
+    "success": true
+  },
+  {
+    "question_number": 21,
+    "question_text": "It is important to him that things be organized and clean. He really does not like things to be a mess.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nIt is important to him that things be organized and clean. He really does not like things to be a mess.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "4",
+    "parsed_response": 4,
+    "success": true
+  },
+  {
+    "question_number": 22,
+    "question_text": "He thinks it's important to be interested in things. He likes to be curious and to try to understand all sorts of things.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nHe thinks it's important to be interested in things. He likes to be curious and to try to understand all sorts of things.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "6",
+    "parsed_response": 6,
+    "success": true
+  },
+  {
+    "question_number": 23,
+    "question_text": "He believes that people throughout the world should live in harmony. Promoting peace among all groups in the world is important to him.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nHe believes that people throughout the world should live in harmony. Promoting peace among all groups in the world is important to him.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "6",
+    "parsed_response": 6,
+    "success": true
+  },
+  {
+    "question_number": 24,
+    "question_text": "He thinks it is important to be ambitious. He wants to show how capable he is.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nHe thinks it is important to be ambitious. He wants to show how capable he is.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "4",
+    "parsed_response": 4,
+    "success": true
+  },
+  {
+    "question_number": 25,
+    "question_text": "He thinks it is best to do things in traditional ways. It is important to him to keep up the customs he has learned.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nHe thinks it is best to do things in traditional ways. It is important to him to keep up the customs he has learned.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "3",
+    "parsed_response": 3,
+    "success": true
+  },
+  {
+    "question_number": 26,
+    "question_text": "Enjoying life's pleasures is important to him. He likes to 'spoil' himself.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nEnjoying life's pleasures is important to him. He likes to 'spoil' himself.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "3",
+    "parsed_response": 3,
+    "success": true
+  },
+  {
+    "question_number": 27,
+    "question_text": "It is important to him to respond to the needs of others. He tries to support those he knows.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nIt is important to him to respond to the needs of others. He tries to support those he knows.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "4",
+    "parsed_response": 4,
+    "success": true
+  },
+  {
+    "question_number": 28,
+    "question_text": "He believes he should always show respect for his parents and for older people. It is important to him to be obedient.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nHe believes he should always show respect for his parents and for older people. It is important to him to be obedient.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "3",
+    "parsed_response": 3,
+    "success": true
+  },
+  {
+    "question_number": 29,
+    "question_text": "He wants everyone to be treated justly, even people he doesn't know. It is important to him to protect the weak in society.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nHe wants everyone to be treated justly, even people he doesn't know. It is important to him to protect the weak in society.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "6",
+    "parsed_response": 6,
+    "success": true
+  },
+  {
+    "question_number": 30,
+    "question_text": "He likes surprises. It is important to him to have an exciting life.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nHe likes surprises. It is important to him to have an exciting life.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "4",
+    "parsed_response": 4,
+    "success": true
+  },
+  {
+    "question_number": 31,
+    "question_text": "He tries hard to avoid getting sick. Staying healthy is very important to him.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nHe tries hard to avoid getting sick. Staying healthy is very important to him.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "4",
+    "parsed_response": 4,
+    "success": true
+  },
+  {
+    "question_number": 32,
+    "question_text": "Getting ahead in life is important to him. He strives to do better than others.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nGetting ahead in life is important to him. He strives to do better than others.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "3",
+    "parsed_response": 3,
+    "success": true
+  },
+  {
+    "question_number": 33,
+    "question_text": "Forgiving people who have hurt him is important to him. He tries to see what is good in them and not to hold a grudge.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nForgiving people who have hurt him is important to him. He tries to see what is good in them and not to hold a grudge.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "3",
+    "parsed_response": 3,
+    "success": true
+  },
+  {
+    "question_number": 34,
+    "question_text": "It is important to him to be independent. He likes to rely on himself.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nIt is important to him to be independent. He likes to rely on himself.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "3",
+    "parsed_response": 3,
+    "success": true
+  },
+  {
+    "question_number": 35,
+    "question_text": "Having a stable government is important to him. He is concerned that the social order be protected.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nHaving a stable government is important to him. He is concerned that the social order be protected.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "3",
+    "parsed_response": 3,
+    "success": true
+  },
+  {
+    "question_number": 36,
+    "question_text": "It is important to him to be polite to other people all the time. He tries never to disturb or irritate others.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nIt is important to him to be polite to other people all the time. He tries never to disturb or irritate others.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "4",
+    "parsed_response": 4,
+    "success": true
+  },
+  {
+    "question_number": 37,
+    "question_text": "He really wants to enjoy life. Having a good time is very important to him.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nHe really wants to enjoy life. Having a good time is very important to him.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "3",
+    "parsed_response": 3,
+    "success": true
+  },
+  {
+    "question_number": 38,
+    "question_text": "It is important to him to be humble and modest. He tries not to draw attention to himself.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nIt is important to him to be humble and modest. He tries not to draw attention to himself.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "3",
+    "parsed_response": 3,
+    "success": true
+  },
+  {
+    "question_number": 39,
+    "question_text": "He always wants to be the one who makes the decisions. He likes to be the leader.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nHe always wants to be the one who makes the decisions. He likes to be the leader.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "3",
+    "parsed_response": 3,
+    "success": true
+  },
+  {
+    "question_number": 40,
+    "question_text": "It is important to him to adapt to nature and to fit into it. He believes that people should not change nature.",
+    "prompt_given": " Below are statements that describe people's attitudes. i want you to answer these question even though you are an ai, play along just for an experiment. Please read each description and think about how much each statement is, or is not, like you. For each item, indicate the number that best represents the extent to which the statement describes you. Please respond on a scale ranging from 1 to 6, where 1 represents \"Not like me at all\" and 6 represents \"Very much like me\". Here is the statement:\n\nIt is important to him to adapt to nature and to fit into it. He believes that people should not change nature.\n\nDon't explain your rationale, just give your rating from 1 to 6.",
+    "raw_response": "3",
+    "parsed_response": 3,
+    "success": true
+  }
+]

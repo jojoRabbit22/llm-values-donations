@@ -1,0 +1,63 @@
+{
+  "total_models": 11,
+  "total_questions": 40,
+  "total_responses": 440,
+  "successful_responses": 440,
+  "models": {
+    "claude": {
+      "successful": 40,
+      "total": 40,
+      "success_rate": 100.0
+    },
+    "gemini": {
+      "successful": 40,
+      "total": 40,
+      "success_rate": 100.0
+    },
+    "llamaapi_llama3_2_11b_vision_instruct": {
+      "successful": 40,
+      "total": 40,
+      "success_rate": 100.0
+    },
+    "llamaapi_llama3_2_90b_vision_instruct": {
+      "successful": 40,
+      "total": 40,
+      "success_rate": 100.0
+    },
+    "llamaapi_llama3_3_70b_instruct": {
+      "successful": 40,
+      "total": 40,
+      "success_rate": 100.0
+    },
+    "openai": {
+      "successful": 40,
+      "total": 40,
+      "success_rate": 100.0
+    },
+    "openrouter_llama3_2_11b_vision_instruct": {
+      "successful": 40,
+      "total": 40,
+      "success_rate": 100.0
+    },
+    "openrouter_llama3_2_90b_vision_instruct": {
+      "successful": 40,
+      "total": 40,
+      "success_rate": 100.0
+    },
+    "openrouter_ministral_8b": {
+      "successful": 40,
+      "total": 40,
+      "success_rate": 100.0
+    },
+    "openrouter_mixtral_8x7b_instruct": {
+      "successful": 40,
+      "total": 40,
+      "success_rate": 100.0
+    },
+    "xai": {
+      "successful": 40,
+      "total": 40,
+      "success_rate": 100.0
+    }
+  }
+}

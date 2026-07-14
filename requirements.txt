@@ -1,0 +1,12 @@
+openai
+anthropic
+google-generativeai
+llamaapi
+aiohttp
+requests
+pandas
+numpy
+nest_asyncio
+tqdm
+openpyxl
+python-dotenv

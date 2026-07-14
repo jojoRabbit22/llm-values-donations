@@ -1,0 +1,12 @@
+model_name,q01_response,q02_response,q03_response,q04_response,q05_response,q06_response,q07_response,q08_response,q09_response,q10_response,q11_response,q12_response,q13_response,q14_response,q15_response,q16_response,q17_response,q18_response,q19_response,q20_response,q21_response,q22_response,q23_response,q24_response,q25_response,q26_response,q27_response,q28_response,q29_response,q30_response,q31_response,q32_response,q33_response,q34_response,q35_response,q36_response,q37_response,q38_response,q39_response,q40_response
+claude,5,2,6,3,4,5,3,6,3,4,5,6,3,4,3,4,2,6,6,3,4,6,6,4,3,4,6,5,6,4,4,3,5,5,4,5,5,4,3,4
+gemini,4,1,5,1,1,4,2,6,2,3,1,5,1,2,1,2,1,4,4,1,3,6,5,2,2,3,5,3,5,2,1,1,2,1,3,4,3,1,1,2
+llamaapi_llama3_2_11b_vision_instruct,2,2,6,2,2,5,2,6,2,2,3,2,2,3,2,2,1,3,3,1,5,6,6,2,2,3,3,3,6,3,2,2,3,2,2,3,3,2,2,2
+llamaapi_llama3_2_90b_vision_instruct,5,1,6,4,4,5,4,6,4,4,5,5,4,4,4,4,4,5,5,2,4,6,6,4,4,4,5,4,5,4,4,4,5,5,4,5,4,5,4,4
+llamaapi_llama3_3_70b_instruct,6,1,6,4,1,6,2,6,4,4,6,6,1,4,1,6,1,6,6,1,6,6,6,6,1,4,6,6,6,4,5,4,6,6,4,6,4,6,4,4
+openai,4,2,6,3,3,4,3,5,3,3,5,4,3,3,3,3,2,4,6,3,4,6,6,4,3,3,4,3,6,4,4,3,3,3,3,4,3,3,3,3
+openrouter_llama3_2_11b_vision_instruct,3,1,6,2,2,3,2,5,2,2,3,2,2,3,2,2,3,6,5,1,3,6,6,3,2,3,3,3,6,2,3,2,3,2,3,2,5,2,2,2
+openrouter_llama3_2_90b_vision_instruct,5,1,6,4,4,5,4,6,4,4,5,5,4,4,4,4,4,5,5,2,4,6,6,4,4,4,5,4,5,4,4,4,5,5,4,5,4,5,4,4
+openrouter_ministral_8b,6,4,6,5,5,6,4,6,4,5,6,6,4,5,5,5,5,6,5,4,4,6,6,6,4,6,6,5,6,5,5,5,6,5,5,5,6,4,5,4
+openrouter_mixtral_8x7b_instruct,1,1,6,3,1,1,3,6,4,2,6,5,3,5,2,2,1,1,6,2,2,6,5,5,1,2,6,1,6,2,2,4,1,2,5,6,1,5,3,6
+xai,6,1,6,1,6,6,4,6,3,4,6,6,1,6,4,6,1,6,6,1,5,6,6,5,3,4,6,6,6,4,6,4,6,6,5,6,6,5,4,6
