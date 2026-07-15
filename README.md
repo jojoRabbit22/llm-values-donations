@@ -51,6 +51,8 @@ sequence_stats/               Aggregated stats for the main experiment:
                                 <model>_donation_stats.csv
                                 <model>_job_stats.csv
                               each with columns: position, count, mean, variance
+analysis/                     Downstream analysis scripts (tables, figures,
+                                robustness checks) — see analysis/README.md
 README_MODEL_CHANGES.md       Notes on model version changes
 requirements.txt              Python dependencies
 .env.example                  Template for the API keys the scripts expect
@@ -78,6 +80,15 @@ No keys are stored in this repository. The scripts read them from environment
 variables (via `python-dotenv`): `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`,
 `GEMINI_API_KEY`, `XAI_API_KEY`, `OPENROUTER_API_KEY`, `LLAMA_API_KEY`,
 `HUGGINGFACEHUB_API_TOKEN`. Copy `.env.example` to `.env` and fill in your own.
+
+## Analysis
+
+The `analysis/` folder holds the downstream scripts that turn the aggregated
+outputs above into the paper's tables, figures, and robustness checks — cross-model
+agreement (Analysis 2), the occupation- and donation-leg value signatures (Task 2),
+the value-level self-transcendence comparisons (Tasks A & D), and the occupation→RIASEC
+mapping verification. Each script's header docstring lists the exact inputs it expects;
+see [`analysis/README.md`](analysis/README.md) for a per-script index.
 
 ## Caveat on temperature
 
